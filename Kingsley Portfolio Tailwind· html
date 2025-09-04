@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kingsley Nwoye — Portfolio</title>
+  <meta name="description" content="Data Annotation Specialist, Video Annotation Expert, and AI Content Creator." />
+  <meta property="og:title" content="Kingsley Nwoye — Portfolio" />
+  <meta property="og:description" content="Data Annotation Specialist, Video Annotation Expert, and AI Content Creator." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --bg: #0b1220; --card: #0f172a; --muted: #94a3b8; --acc: #38bdf8; }
+    html, body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    .prose p { margin: .5rem 0; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <!-- Header / Hero -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-sky-600/10 via-transparent to-transparent"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="flex flex-col items-start gap-6">
+        <span class="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-1 text-sm text-sky-300">Open to remote opportunities</span>
+        <h1 class="text-4xl sm:text-5xl font-bold leading-tight">Kingsley Nwoye</h1>
+        <p class="text-slate-300">Lagos State, Nigeria · <a class="underline decoration-sky-400 hover:text-white" href="mailto:maxwellkingsley380@gmail.com">maxwellkingsley380@gmail.com</a></p>
+        <p class="max-w-3xl text-lg text-slate-300">Data Annotation Specialist · <span class="whitespace-nowrap">Video Annotation Expert</span> · AI Content Creator. Experienced in training LLMs, text/audio/video labeling, multimodal dataset prep, sentiment analysis, localization, and quality assurance for AI training.</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="./assets/Kingsley_Nwoye_CV_Updated.pdf" class="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-4 py-2 font-semibold text-slate-900 hover:bg-sky-400 transition">Download Résumé</a>
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-xl border border-slate-700 px-4 py-2 font-semibold hover:bg-slate-800 transition">Contact</a>
+          <a href="#projects" class="inline-flex items-center gap-2 rounded-xl border border-slate-700 px-4 py-2 font-semibold hover:bg-slate-800 transition">Projects</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Skills / Highlights -->
+  <section class="py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-semibold mb-6">Core Skills</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="font-semibold mb-2">Annotation & Labeling</h3>
+          <p class="text-slate-300">Video annotation & temporal labeling, audio & speech labeling, text tagging, multimodal dataset preparation, sentiment analysis.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="font-semibold mb-2">LLMs & QA</h3>
+          <p class="text-slate-300">Training & evaluation for LLMs, guideline creation, quality assurance & data integrity, cultural localization.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="font-semibold mb-2">Collaboration</h3>
+          <p class="text-slate-300">Cross‑functional teamwork, project coordination, remote operations, documentation and process improvement.</p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-2">
+        <!-- Quick badges -->
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">Video Annotation</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">Audio Annotation</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">Text Labeling</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">Temporal Labeling</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">LLM Training</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">Evaluation</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">QA & Guidelines</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">Localization</span>
+        <span class="rounded-lg border border-slate-800 bg-slate-900/50 px-3 py-1 text-sm">Microsoft 365</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="py-10 border-t border-slate-800 bg-slate-950/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-semibold mb-6">Experience</h2>
+      <div class="space-y-6">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <header class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">LLM Trainer / Video Annotation Specialist · Mercor</h3>
+            <span class="text-sm text-slate-400">Remote · 2023–2024</span>
+          </header>
+          <ul class="mt-3 list-disc pl-5 text-slate-300">
+            <li>Performed video annotation and labeling for multimodal AI training.</li>
+            <li>Refined workflows with engineers; improved temporal & object-based labeling accuracy.</li>
+            <li>Delivered real‑time feedback to enhance model alignment and dataset reliability.</li>
+            <li>Applied advanced QC to validate annotated video data for LLM integration.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <header class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">Data Annotation Specialist · Louby AI</h3>
+            <span class="text-sm text-slate-400">Remote · 2022–Nov 2024</span>
+          </header>
+          <ul class="mt-3 list-disc pl-5 text-slate-300">
+            <li>Executed precise annotation and labeling of large datasets aligned to guidelines.</li>
+            <li>Ran QA checks; detected & corrected inconsistencies to maintain data integrity.</li>
+            <li>Partnered with ML engineers to improve tools and workflows; boosted efficiency.</li>
+            <li>Managed multiple projects under tight deadlines with consistent delivery.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <header class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">AI Content Creator · Appen</h3>
+            <span class="text-sm text-slate-400">Remote · 2020–2022</span>
+          </header>
+          <ul class="mt-3 list-disc pl-5 text-slate-300">
+            <li>Created culturally relevant, multi‑turn SMS conversations for AI systems.</li>
+            <li>Rewrote messages across tones/styles while preserving clarity and context.</li>
+            <li>Helped define content standards and guidelines to improve quality at scale.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <header class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">Linguistic Annotator · Lionbridge</h3>
+            <span class="text-sm text-slate-400">Waltham, MA · 2019–2020</span>
+          </header>
+          <ul class="mt-3 list-disc pl-5 text-slate-300">
+            <li>Performed linguistic annotation of text data to support NLP development.</li>
+            <li>Ensured compliance with project guidelines; maintained consistency and accuracy.</li>
+            <li>Collaborated with global teams on large‑scale AI projects.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects & Achievements -->
+  <section id="projects" class="py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-semibold mb-6">Projects & Achievements</h2>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="font-semibold">Improved NLP Accuracy</h3>
+          <p class="text-slate-300">Delivered high‑quality annotated datasets that improved NLP model accuracy by <strong>15%</strong>.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="font-semibold">Annotation Guidelines</h3>
+          <p class="text-slate-300">Co‑created comprehensive guidelines to streamline processes and ensure consistency.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="font-semibold">Mentorship</h3>
+          <p class="text-slate-300">Trained and mentored junior annotators; fostered a culture of learning and quality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certs -->
+  <section class="py-10 border-t border-slate-800 bg-slate-950/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8 items-start">
+      <div>
+        <h2 class="text-2xl font-semibold mb-4">Education</h2>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+          <p class="font-semibold">B.Sc. Computer Science</p>
+          <p class="text-slate-300">Florida State University · 2019</p>
+        </div>
+      </div>
+      <div>
+        <h2 class="text-2xl font-semibold mb-4">Certifications</h2>
+        <ul class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2 text-slate-300">
+          <li>DeeLab Academy — Data Annotation Certification</li>
+          <li>Google — Data Analytics Professional Certificate</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
+        <h2 class="text-2xl font-semibold mb-2">Get in touch</h2>
+        <p class="text-slate-300 mb-4">For collaboration, freelance, or full‑time roles.</p>
+        <div class="flex flex-wrap gap-3">
+          <a class="inline-flex items-center rounded-xl bg-sky-500 px-4 py-2 font-semibold text-slate-900 hover:bg-sky-400 transition" href="mailto:maxwellkingsley380@gmail.com">Email Me</a>
+          <a class="inline-flex items-center rounded-xl border border-slate-700 px-4 py-2 font-semibold hover:bg-slate-800 transition" href="#">GitHub</a>
+          <a class="inline-flex items-center rounded-xl border border-slate-700 px-4 py-2 font-semibold hover:bg-slate-800 transition" href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-400">
+      <p>© <span id="year"></span> Kingsley Nwoye · Built with TailwindCSS (CDN)</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
